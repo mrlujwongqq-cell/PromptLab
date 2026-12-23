@@ -1,0 +1,9 @@
+{
+    "edition":  25,
+    "version":  "v25",
+    "size":  9987072,
+    "sha256":  "1455B2A2570E27B6E2917D7EC4D953B56B6A392B25A61151787A20224D4A6348",
+    "url":  "https://github.com/mrlujwongqq-cell/PromptLab/releases/download/v25/PromptLab.exe",
+    "notes":  "首个公开发布正式版（v25）：内置 GitHub Releases 自动更新与 SHA256 校验、提示词工程会话工作台、跨轮变量记忆、试跑验货、全局悬浮转译栏与离线 OCR。",
+    "publishedAt":  "2026-12-23T10:21:38Z"
+}
